@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: climalert
+rest-clima:
+  base-url: https://api.weatherapi.com/v1
+  api-key: cd3d8d1506f2405ab85135843260107
+correo-clima:
+  emisor: mdimascio@frba.utn.edu.ar
+  contrasenia: dwfo qsoa tkqf fzeg
+  prueba: matias.dimascio@gmail.com
+  admin: admin@clima.com
+  emergencias: emergencias@clima.com
+  meteorologia: meteorologia@clima.com
